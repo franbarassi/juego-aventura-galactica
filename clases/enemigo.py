@@ -14,7 +14,7 @@ class Enemigo:
 
     def atacar(self):
         """Ataque con daño variable basado en su stat base, con 20% de chance de crítico."""
-        dano = random.randint(self.dano - 3, self.dano + 5)
+        dano = random.randint(max(1, self.dano - 3), self.dano + 5)
         if random.random() < 0.20:
             dano = int(dano * 1.5)
             print("¡GOLPE CRÍTICO del enemigo!")
